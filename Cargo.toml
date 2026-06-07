@@ -1,0 +1,11 @@
+[package]
+name = "spring-mass"
+version = "0.1.0"
+edition = "2021"
+description = "Spring-mass system with constraint solving, Verlet integration, and cloth simulation"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/SuperInstance/spring-mass"
+keywords = ["physics", "spring", "mass", "cloth", "simulation"]
+categories = ["science", "simulation"]
+
+[dependencies]
